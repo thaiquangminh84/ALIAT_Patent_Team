@@ -1,0 +1,9 @@
+# Không bao giờ đưa dữ liệu lên kho này
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.docx
+*.doc
+*.pdf
+~$*
